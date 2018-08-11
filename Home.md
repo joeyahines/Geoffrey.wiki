@@ -26,7 +26,7 @@ The first time Geoffrey.py is run, a config file is generated. Included are sett
 * Database - SQL database name
 
 ### Minecraft Args
-* dynmap_url - url pointing to the dynmap. ig. http://24carrotcraft.com:8123/
+* dynmap_url - url pointing to the dynmap e.g. http://24carrotcraft.com:8123/
 * world_name - the name of the overworld as it would appear on the dynmap
 
 ### Logging Args
