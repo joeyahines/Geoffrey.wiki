@@ -2,7 +2,7 @@
 Geoffrey (pronounced JOFF-ree) started his life as an inside joke none of you will understand.
 At some point, she was to become an airhorn bot. Now, they know where your stuff is.
 
-The bot is written 100% in Python. It uses the discord.py API for interfacing with Discord and SQLAlchemy database access.
+The bot is written 100% in Python. It uses the discord.py API for interfacing with Discord and SQLAlchemy for database access.
 
 # Dependencies
 * Discord.py
