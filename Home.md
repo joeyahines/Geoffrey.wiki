@@ -37,9 +37,12 @@ The first time Geoffrey.py is run, the GeoffreyConfig.ini file is generated. Her
 
 ### Special Names
 Users that don't have their MC username as their nickname can be put here following the format:
-> [Discord Display Name] = [MC Account name]
 
 ```
+[Discord Display Name] = [MC Account name]
+
+[Special Names]
 dootb.in ꙩ ⃤ = aeskdar
 Etz = Etzelia
+...
 ```
