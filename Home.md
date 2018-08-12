@@ -7,6 +7,7 @@ The bot is written 100% in Python. It uses the discord.py API for interfacing wi
 Discord nicknames on the server are assumed to be the user's MC username.
 
 # Dependencies
+* Python 3.6+
 * Discord.py
 * SQLAlchemy
 * pymysql
