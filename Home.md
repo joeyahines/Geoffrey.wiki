@@ -44,5 +44,32 @@ Users that don't have their MC username as their nickname can be put here follow
 [Special Names]
 dootb.in ꙩ ⃤ = aeskdar
 Etz = Etzelia
-...
+```
+
+### Example Config
+```
+[Discord]
+token = 123
+status = Season 4
+prefix = ?
+bot_mod = 456
+
+[SQL]
+dialect+driver = mysql+mysqldb
+username = Cool
+password = User
+host =  localhost
+port = 123
+database = geoffrey_db
+
+[Minecraft]
+world_name = season4
+dynmap_url = http://24carrotcraft.com:8123
+
+[Logging]
+count = 7
+rotation_duration = 1
+
+[Special Names]
+dootb.in ꙩ ⃤ = aeskdar
 ```
