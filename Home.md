@@ -4,6 +4,8 @@ At some point, she was to become an airhorn bot. Now, they know where your stuff
 
 The bot is written 100% in Python. It uses the discord.py API for interfacing with Discord and SQLAlchemy for database access.
 
+Discord nicknames on the server are assumed to be the user's MC username.
+
 # Dependencies
 * Discord.py
 * SQLAlchemy
@@ -17,7 +19,7 @@ The first time Geoffrey.py is run, a config file is generated. Included are sett
 * prefix - command prefix character
 * bot_mod - rank id of the bod moderator rank on discord
 
-### SQL Database Args
+### SQL Database
 * dialect+driver - SQL back-end to use, tested with mysql+mysqldb
 * username - SQL usernmae
 * password - password for SQL user
@@ -25,10 +27,15 @@ The first time Geoffrey.py is run, a config file is generated. Included are sett
 * port - SQL server port
 * Database - SQL database name
 
-### Minecraft Args
+### Minecraft
 * dynmap_url - url pointing to the dynmap e.g. http://24carrotcraft.com:8123/
 * world_name - the name of the overworld as it would appear on the dynmap
 
-### Logging Args
+### Logging
 * count - number of backups to keep before deleting the oldest log
 * rotation_duration - number of days to wait before rotating log files
+
+### Special Names
+Users that don't have their MC username as their nickname can be put here following the format:
+ [Discord Display Name] = [MC Account name]
+ e.g. dootb.in ꙩ ⃤ = aeskdar
