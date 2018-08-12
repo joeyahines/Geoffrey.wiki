@@ -23,7 +23,7 @@
 ### Special Names
 Users that don't have their MC username as their nickname can be put here following the format:
 
-```INI
+```
 [Discord Display Name] = [MC Account name]
 
 [Special Names]
@@ -32,7 +32,7 @@ Etz = Etzelia
 ```
 
 ### Example Config
-```
+```INI
 [Discord]
 token = 123
 status = Season 4
