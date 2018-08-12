@@ -5,7 +5,7 @@
 * bot_mod - rank id of the bod moderator rank on discord
 
 ### SQL Database
-* dialect+driver - SQL back-end to use, tested with mysql+mysqldb
+* dialect+driver - SQL back-end to use, tested with pymysql
 * username - SQL usernmae
 * password - password for SQL user
 * host - SQL server host
@@ -40,7 +40,7 @@ prefix = ?
 bot_mod = 456
 
 [SQL]
-dialect+driver = mysql+mysqldb
+dialect+driver = mysql+pymysql
 username = Cool
 password = User
 host =  localhost
