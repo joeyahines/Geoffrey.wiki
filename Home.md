@@ -9,11 +9,12 @@ Discord nicknames on the server are assumed to be the user's MC username.
 # Dependencies
 * Discord.py
 * SQLAlchemy
+* pymysql
 
 # First Time Startup
 The first time Geoffrey.py is run, the [GeoffreyConfig.ini](https://github.com/joeyahines/Geoffrey/wiki/Geoffrey-Config) file is generated. Here, many parameters of the bot can be changed to customize the bot.
 
-After populating that file, running Geoffrey.py again will start the bot. Once logged in discord, a OAuth link will be generated to add the bot to a server
+After populating that file, running Geoffrey.py again will start the bot. Once logged in discord, a OAuth link will be generated to add the bot to a server:
 ```
 Starting logging...
 Starting bot...
@@ -24,3 +25,6 @@ Starting bot...
 2018-08-12 13:26:26,853:INFO:bot: Bot url: https://discordapp.com/oauth2/authorize?client_id={ID}&scope=bot
 ...
 ```
+
+# Logging
+Geoffrey generates logs of commands run, Discord and SQLAlchemy events, and any errors it encounters. 
