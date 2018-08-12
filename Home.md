@@ -28,4 +28,4 @@ Starting bot...
 ```
 
 # Logging
-Geoffrey generates logs of commands run, Discord and SQLAlchemy events, and any errors it encounters. 
+Geoffrey generates logs of commands run, Discord and SQLAlchemy events, and any errors it encounters. The logs are saved as Geoffrey.log. The duration before rotating the log and the number of logs to keep can be set in [GeoffreyConfig.ini](https://github.com/joeyahines/Geoffrey/wiki/Geoffrey-Config).
