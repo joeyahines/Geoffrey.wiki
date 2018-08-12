@@ -11,65 +11,16 @@ Discord nicknames on the server are assumed to be the user's MC username.
 * SQLAlchemy
 
 # First Time Startup
-The first time Geoffrey.py is run, the GeoffreyConfig.ini file is generated. Here, many parameters of the bot can be changed.
+The first time Geoffrey.py is run, the [GeoffreyConfig.ini](https://github.com/joeyahines/Geoffrey/wiki/Geoffrey-Config) file is generated. Here, many parameters of the bot can be changed to customize the bot.
 
-### Discord
-* token - the bot's discord login token
-* status - message to display on the bot's status (Playing {status})
-* prefix - command prefix character
-* bot_mod - rank id of the bod moderator rank on discord
-
-### SQL Database
-* dialect+driver - SQL back-end to use, tested with mysql+mysqldb
-* username - SQL usernmae
-* password - password for SQL user
-* host - SQL server host
-* port - SQL server port
-* Database - SQL database name
-
-### Minecraft
-* dynmap_url - url pointing to the dynmap e.g. http://24carrotcraft.com:8123/
-* world_name - the name of the overworld as it would appear on the dynmap
-
-### Logging
-* count - number of backups to keep before deleting the oldest log
-* rotation_duration - number of days to wait before rotating log files
-
-### Special Names
-Users that don't have their MC username as their nickname can be put here following the format:
-
+After populating that file, running Geoffrey.py again will start the bot. Once logged in discord, a OAuth link will be generated to add the bot to a server
 ```
-[Discord Display Name] = [MC Account name]
-
-[Special Names]
-dootb.in ꙩ ⃤ = aeskdar
-Etz = Etzelia
-```
-
-### Example Config
-```
-[Discord]
-token = 123
-status = Season 4
-prefix = ?
-bot_mod = 456
-
-[SQL]
-dialect+driver = mysql+mysqldb
-username = Cool
-password = User
-host =  localhost
-port = 123
-database = geoffrey_db
-
-[Minecraft]
-world_name = season4
-dynmap_url = http://24carrotcraft.com:8123
-
-[Logging]
-count = 7
-rotation_duration = 1
-
-[Special Names]
-dootb.in ꙩ ⃤ = aeskdar
+Starting logging...
+Starting bot...
+2018-08-12 13:26:23,803:INFO:bot: Logging into Discord...
+2018-08-12 13:26:26,599:INFO:bot: Updating MC usernames...
+2018-08-12 13:26:26,788:INFO:bot: Username update done.
+2018-08-12 13:26:26,788:INFO:bot: Geoffrey Online, ID: {ID}
+2018-08-12 13:26:26,853:INFO:bot: Bot url: https://discordapp.com/oauth2/authorize?client_id={ID}&scope=bot
+...
 ```
