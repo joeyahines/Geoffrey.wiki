@@ -11,7 +11,7 @@ Discord nicknames on the server are assumed to be the user's MC username.
 * SQLAlchemy
 
 # First Time Startup
-The first time Geoffrey.py is run, a config file is generated. Included are settings that are useful to change. 
+The first time Geoffrey.py is run, the GeoffreyConfig.ini file is generated. Here, many parameters of the bot can be changed.
 
 ### Discord
 * token - the bot's discord login token
@@ -39,4 +39,7 @@ The first time Geoffrey.py is run, a config file is generated. Included are sett
 Users that don't have their MC username as their nickname can be put here following the format:
 > [Discord Display Name] = [MC Account name]
 
-> e.g. dootb.in ꙩ ⃤ = aeskdar`
+```
+dootb.in ꙩ ⃤ = aeskdar
+Etz = Etzelia
+```
