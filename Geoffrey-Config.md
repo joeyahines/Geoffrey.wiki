@@ -2,7 +2,7 @@
 * token - the bot's discord login token
 * status - message to display on the bot's status (Playing {status})
 * prefix - command prefix character
-* bot_mod - rank id of the bod moderator rank on discord
+* bot_mod - list of rank ids than can use the admin commands
 
 ### SQL Database
 * dialect+driver - SQL back-end to use, tested with pymysql
@@ -37,7 +37,7 @@ Etz = Etzelia
 token = 123
 status = Season 4
 prefix = ?
-bot_mod = 456
+bot_mod = 456,789,101112
 
 [SQL]
 dialect+driver = mysql+pymysql
