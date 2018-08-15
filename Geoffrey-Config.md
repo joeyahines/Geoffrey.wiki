@@ -2,7 +2,7 @@
 * token - the bot's discord login token
 * status - message to display on the bot's status (Playing {status})
 * prefix - command prefix character
-* bot_mod - list of rank ids than can use the admin commands
+* bot_mod - list of rank ids than can use the admin commands. Each rank should be separated by a ','
 
 ### SQL Database
 * dialect+driver - SQL back-end to use, tested with pymysql
