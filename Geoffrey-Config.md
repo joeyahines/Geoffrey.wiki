@@ -7,11 +7,11 @@
 
 ### SQL Database
 * dialect+driver - SQL back-end to use, tested with pymysql
-* username - SQL usernmae
-* password - password for SQL user
-* host - SQL server host
-* port - SQL server port
-* Database - SQL database name
+* username - username
+* password - user password
+* host - server host
+* port - server port
+* Database - database name
 
 ### Minecraft
 * dynmap_url - url pointing to the dynmap e.g. http://24carrotcraft.com:8123/
