@@ -39,6 +39,7 @@ token = 123
 status = Season 4
 prefix = ?
 bot_mod = 456,789,101112
+error_users = 123,456
 
 [SQL]
 dialect+driver = mysql+pymysql
