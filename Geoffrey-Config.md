@@ -3,6 +3,7 @@
 * status - message to display on the bot's status (Playing {status})
 * prefix - command prefix character
 * bot_mod - list of rank ids than can use the admin commands. Each rank should be separated by a ','
+* error_users - list of user ids who should get a PM when something bad happens to the bot. Each id should be separated by a ','
 
 ### SQL Database
 * dialect+driver - SQL back-end to use, tested with pymysql
