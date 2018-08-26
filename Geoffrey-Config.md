@@ -16,6 +16,10 @@
 ### Minecraft
 * dynmap_url - url pointing to the dynmap e.g. http://24carrotcraft.com:8123/
 * world_name - the name of the overworld as it would appear on the dynmap
+* north_tunnel - name of the north nether tunnel
+* east_tunnel - name of the east nether tunnel
+* south_tunnel - name of the south nether tunnel
+* west_tunnel - name of the west nether tunnel
 
 ### Logging
 * count - number of backups to keep before deleting the oldest log
@@ -52,6 +56,10 @@ database = geoffrey_db
 [Minecraft]
 world_name = season4
 dynmap_url = http://24carrotcraft.com:8123
+north_tunnel = North
+east_tunnel = East
+south_tunnel = South
+west_tunnel = West
 
 [Logging]
 count = 7
